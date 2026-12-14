@@ -57,3 +57,11 @@ Cliquez sur **Implement** sous le plan validé, ou passez en mode Agent et colle
 ```text
 Exécute le plan validé. Demande avant d'installer quoi que ce soit.
 ```
+
+## 3c · Proposer des règles pour la skill (mode Agent, optionnel)
+
+Consigne de base : écrire vous-même les lignes 8 et 9 de votre SKILL.md à partir de `docs/audit.md`. Raccourci autorisé : faire proposer les règles, puis les relire, en garder deux et les corriger.
+
+```text
+Lis docs/audit.md. Pour chaque erreur, propose une règle générale à ajouter en fin de .github/skills/verif-analyse/SKILL.md, formulée comme un ordre. Ne modifie pas le fichier : montre-moi d'abord les règles.
+```
