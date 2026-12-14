@@ -1,0 +1,27 @@
+# formation-ia-2
+
+Projet support de la formation interne « IA pour la recherche #2 : déléguer et vérifier » (UMR 7300 ESPACE, IMREDD, 15 décembre 2026).
+
+Fil rouge : la consommation d'espaces naturels, agricoles et forestiers (NAF) dans les Alpes-Maritimes depuis 2011.
+
+## Avant la séance
+
+1. Installer PyCharm 2025.3 ou plus récent, avec le plugin GitHub Copilot à jour et un compte Copilot actif.
+2. Installer uv : https://docs.astral.sh/uv/getting-started/installation/
+3. Cloner ce dépôt, puis l'ouvrir dans PyCharm. PyCharm propose de créer l'environnement uv à partir de `pyproject.toml` : accepter. En ligne de commande : `uv sync`.
+4. Dans la console Python du projet, taper :
+
+   ```python
+   import pandas, geopandas
+   ```
+
+   Aucune erreur ne doit s'afficher. En cas de problème, écrire au formateur avant la séance.
+
+## Contenu
+
+- `data/` : les données (voir `data/SOURCES.md`). Ne pas modifier.
+- `docs/` : `question.md` (bloc 1), `audit.md` (bloc 3), `methods.md`.
+- `src/`, `outputs/` : vides, remplis pendant la séance.
+- `AGENTS.md` : conventions lues automatiquement par l'agent Copilot.
+
+Contact : pierre-alain.mannoni@univ-cotedazur.fr
