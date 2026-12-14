@@ -20,7 +20,7 @@ Fil rouge : la consommation d'espaces naturels, agricoles et forestiers (NAF) da
 ## Contenu
 
 - `data/` : les données (voir `data/SOURCES.md`). Ne pas modifier.
-- `docs/` : `question.md` (bloc 1), `audit.md` (bloc 3), `methods.md`.
+- `docs/` : `prompts.md` (les prompts à copier pendant la séance), `question.md` (bloc 1), `audit.md` (bloc 3), `methods.md`.
 - `src/`, `outputs/` : vides, remplis pendant la séance.
 - `AGENTS.md` : conventions lues automatiquement par l'agent Copilot.
 
