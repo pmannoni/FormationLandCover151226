@@ -8,7 +8,7 @@ Fil rouge : la consommation d'espaces naturels, agricoles et forestiers (NAF) da
 
 1. Installer PyCharm 2025.3 ou plus récent, avec le plugin GitHub Copilot à jour et un compte Copilot actif.
 2. Installer uv : https://docs.astral.sh/uv/getting-started/installation/
-3. Cloner ce dépôt, puis l'ouvrir dans PyCharm. PyCharm propose de créer l'environnement uv à partir de `pyproject.toml` : accepter. En ligne de commande : `uv sync`.
+3. Cloner ce dépôt, puis l'ouvrir dans PyCharm. Pour créer l'environnement : Settings → Python Interpreter → Add Interpreter → uv, et **choisir Python 3.12** dans la liste des versions (pas la plus récente : certains paquets n'existent pas encore précompilés pour elle). En ligne de commande : `uv sync --python 3.12` (uv télécharge Python 3.12 s'il manque).
 4. Dans la console Python du projet, taper :
 
    ```python
