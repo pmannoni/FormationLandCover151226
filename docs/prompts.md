@@ -65,3 +65,17 @@ Consigne de base : écrire vous-même les lignes 8 et 9 de votre SKILL.md à par
 ```text
 Lis docs/audit.md. Pour chaque erreur, propose une règle générale à ajouter en fin de .github/skills/verif-analyse/SKILL.md, formulée comme un ordre. Ne modifie pas le fichier : montre-moi d'abord les règles.
 ```
+
+## 3d · État de l'art avec Consensus (mode Agent, serveur MCP Consensus connecté)
+
+Vérifiez ensuite au moins deux DOI : ouvrez l'article et contrôlez qu'il dit bien ce que l'agent résume.
+
+```text
+Utilise l'outil Consensus. Tu es rapporteur pour une revue de géographie/aménagement.
+Projet : la consommation annuelle d'ENAF dans les Alpes-Maritimes a-t-elle diminué après la loi Climat et Résilience (comparaison 2011-2020 vs 2022-2024, 2021 en transition) ?
+1) Donne 8 à 12 références STRICTEMENT issues de bases bibliographiques, avec DOI vérifiable.
+2) Pour chaque référence : question, méthode, échelle, résultat principal, limite.
+3) Dis ce qui est déjà connu vs ce qui serait nouveau dans ce projet.
+4) Donne 3 objections majeures et 3 améliorations méthodologiques prioritaires.
+5) Si une info n'est pas trouvée, dis "non trouvé" (n'invente rien).
+```
