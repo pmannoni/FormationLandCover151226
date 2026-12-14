@@ -46,7 +46,13 @@ Propose un plan d'analyse en étapes pour répondre à la question avec les fich
 N'écris pas encore de code.
 ```
 
+## 2c · Corriger le plan
+
+Sous le plan, cliquez sur **Update** et écrivez vos corrections. Relisez le plan révisé.
+
 ## 2d · Exécuter (mode Agent)
+
+Cliquez sur **Implement** sous le plan validé, ou passez en mode Agent et collez :
 
 ```text
 Exécute le plan validé. Demande avant d'installer quoi que ce soit.
