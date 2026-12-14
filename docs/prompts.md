@@ -68,14 +68,25 @@ Lis docs/audit.md. Pour chaque erreur, propose une règle générale à ajouter 
 
 ## 3d · État de l'art avec Consensus (mode Agent, serveur MCP Consensus connecté)
 
-Vérifiez ensuite au moins deux DOI : ouvrez l'article et contrôlez qu'il dit bien ce que l'agent résume.
+Deux exigences rendent le résultat vérifiable : **le DOI et son URL pour chaque référence**, et **le format de sortie en tableau**. Ouvrez ensuite au moins deux DOI et contrôlez que l'article dit bien ce que l'agent résume.
 
 ```text
 Utilise l'outil Consensus. Tu es rapporteur pour une revue de géographie/aménagement.
+
 Projet : la consommation annuelle d'ENAF dans les Alpes-Maritimes a-t-elle diminué après la loi Climat et Résilience (comparaison 2011-2020 vs 2022-2024, 2021 en transition) ?
-1) Donne 8 à 12 références STRICTEMENT issues de bases bibliographiques, avec DOI vérifiable.
-2) Pour chaque référence : question, méthode, échelle, résultat principal, limite.
-3) Dis ce qui est déjà connu vs ce qui serait nouveau dans ce projet.
-4) Donne 3 objections majeures et 3 améliorations méthodologiques prioritaires.
-5) Si une info n'est pas trouvée, dis "non trouvé" (n'invente rien).
+
+Exigences:
+- N'utiliser que des références trouvées dans des bases bibliographiques académiques.
+- 8 à 12 références maximum.
+- Pour chaque référence, fournir impérativement: DOI + URL DOI (https://doi.org/...), et indiquer "DOI non trouvé" si absent.
+- Ne rien inventer. Si information absente: "non trouvé".
+
+Sortie attendue (tableau):
+Auteurs | Année | Titre | Revue | DOI | URL DOI | Question | Méthode | Échelle | Résultat principal | Limite
+
+Puis:
+1) Ce qui est déjà connu dans la littérature (synthèse courte).
+2) Ce qui serait réellement nouveau dans ce projet (vs simple application locale).
+3) 3 objections majeures d'un rapporteur.
+4) 3 améliorations méthodologiques prioritaires, concrètes et réalisables avec données françaises.
 ```
