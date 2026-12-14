@@ -24,6 +24,20 @@ Liste les 5 objections les plus sérieuses (confusion entre causes, biais de mes
 Ne propose pas de nouvelles questions.
 ```
 
+## 1c bis · Positionner (de préférence avec un outil qui interroge la littérature)
+
+Remplacez `[coller la question et le protocole retenus]`. Vérifiez chaque DOI cité.
+
+```text
+Tu es rapporteur pour une revue de premier rang en géographie ou en aménagement (Landscape and Urban Planning, Land Use Policy, Environment and Planning B). Ton rôle est de trouver les raisons de rejeter ce projet.
+Projet : [coller la question et le protocole retenus].
+1. État de l'art : cite uniquement des travaux trouvés dans une base bibliographique, avec leur DOI, et dis en une phrase ce que chacun fait déjà. Sans accès à une base, dis-le et ne cite rien.
+2. Nouveauté : qu'est-ce qui serait réellement nouveau, et qu'est-ce qui ne serait qu'une application locale d'une méthode connue ?
+3. Verdict : rejet, révisions majeures ou acceptation, avec les trois objections principales.
+4. Pour viser le haut rang : quelles données, quelle stratégie d'identification causale, quelle échelle de comparaison, quelle contribution théorique ?
+Sépare ce qui vient de sources vérifiables de ce qui relève de ton jugement.
+```
+
 ## 2b · Planifier (agent Plan)
 
 ```text
