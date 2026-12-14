@@ -172,7 +172,7 @@ wheels = [
 ]
 
 [[package]]
-name = "formation-ia-2"
+name = "formationlandcover151226"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

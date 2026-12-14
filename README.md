@@ -1,4 +1,4 @@
-# formation-ia-2
+# FormationLandCover151226
 
 Projet support de la formation interne « IA pour la recherche #2 : déléguer et vérifier » (UMR 7300 ESPACE, IMREDD, 15 décembre 2026).
 
