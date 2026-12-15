@@ -21,6 +21,7 @@ Fil rouge : la consommation d'espaces naturels, agricoles et forestiers (NAF) da
 
 - `data/` : les données (voir `data/SOURCES.md`). Ne pas modifier.
 - `docs/` : `prompts.md` (les prompts à copier pendant la séance), `question.md` (bloc 1), `audit.md` (bloc 3), `methods.md`.
+- `audit/` : outils de l'audit du bloc 3 (`reference.py` et mode d'emploi), à n'ouvrir qu'au bloc 3.
 - `docs/skills/` : modèles de skills, à copier dans `.github/skills/` au bloc 3.
 - `src/`, `outputs/` : vides, remplis pendant la séance.
 - `AGENTS.md` : conventions lues automatiquement par l'agent Copilot.
